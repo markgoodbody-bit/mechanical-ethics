@@ -4,7 +4,9 @@
 
 Mechanical Ethics proposes a **middle-out reasoning language** for people and AI systems facing consequential decisions under uncertainty. It starts with what is happening in the world, looks at who and what is affected, and asks what can be protected, improved or created while meaningful correction remains possible.
 
-**Mechanical Ethics 1.2.3 · 28 November 2026.** [Download the illustrated book](working-editions/v1.2.3/ME-1.2.3.pdf) · [Read the manuscript](working-editions/v1.2.3/ME-1.2.3.md) · [Edition record](working-editions/v1.2.3/README.md)
+**Mechanical Ethics 1.2.4 · 28 November 2026.** [Download the illustrated book](working-editions/v1.2.4/ME-1.2.4.pdf) · [Read the manuscript](working-editions/v1.2.4/ME-1.2.4.md) · [Edition record](working-editions/v1.2.4/README.md)
+
+**Mechanical Ethics 1.2.3 · previous reading edition.** [Download the illustrated book](working-editions/v1.2.3/ME-1.2.3.pdf) · [Read the manuscript](working-editions/v1.2.3/ME-1.2.3.md) · [Edition record](working-editions/v1.2.3/README.md)
 
 **Mechanical Ethics 1.2.2 · previous reading edition.** [Download the illustrated book](working-editions/v1.2.2/ME-1.2.2.pdf) · [Read the manuscript](working-editions/v1.2.2/ME-1.2.2.md) · [Edition record](working-editions/v1.2.2/README.md)
 
