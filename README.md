@@ -4,6 +4,15 @@
 
 Mechanical Ethics proposes a **middle-out reasoning language** for people and AI systems facing consequential decisions under uncertainty. It starts with what is happening in the world, looks at who and what is affected, and asks what can be protected, improved or created while meaningful correction remains possible.
 
+## Read Mechanical Ethics
+
+| What you want to read | Where to start |
+| --- | --- |
+| Current working book, **ME 1.2.7** | [Read the manuscript](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.md) · [Illustrated PDF, 57 pages](https://raw.githubusercontent.com/markgoodbody-bit/mechanical-ethics/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.pdf) · [Working edition records](working-editions/README.md) |
+| Published book, **v1.0.0** | [Start with Mechanical Ethics v1.0.0](working-editions/v1.0/README.md) · [Illustrated PDF, 50 pages](working-editions/v1.0/Mechanical_Ethics_v1.0.0.pdf) · [Release record](RELEASE_v1.0.0.md) |
+| Worked examples | [Which route carried the call?](casebook/09-which-route-carried-the-call.md) · [Casebook](casebook/README.md) |
+| Companion language and mathematics | [TRACE 0.6.8](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [Current single-file TRACE for an AI reader](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) |
+
 ## The idea in a minute
 
 Start with a real situation, not an idealised model. Ask:
@@ -21,22 +30,11 @@ These questions help people investigate a situation rather than supply a moral v
 
 **Why “Mechanical Ethics”?** *Mechanical* refers to the mechanisms through which a decision takes effect: observation, access, timing, power, practical routes and the work of repair. It does **not** mean that ethics can be reduced to a machine or calculated verdict. The language helps make consequential arrangements inspectable while leaving questions of legitimate authority, values and judgement open to those affected and to relevant expertise.
 
-**Start with Mechanical Ethics v1.0.0 — current published edition (26 October 2026):**
-
-**[Read the complete illustrated book — A Middle-Out Reasoning Language](working-editions/v1.0/README.md)**  
-[Read the manuscript in your browser](working-editions/v1.0/ME10_DEV4R_CORR2_Source_Preserved_Master.md) · [Illustrated A4 PDF, 50 pages](working-editions/v1.0/Mechanical_Ethics_v1.0.0.pdf) · [Source and provenance](working-editions/v1.0/PROVENANCE.md)
-
-The formally released v1.0.0 edition is available to read and challenge. Its publication and source identity are documented; independent peer review and field effectiveness are not established. The current reader PDF includes corrected publication labels, the approved safety note on page 3, and subtle definition-paragraph borders. The original manuscript and original release PDF remain preserved; see the [reader-copy correction](working-editions/v1.0/PDF_READER_CORRECTION.md) and [release receipt](RELEASE_v1.0.0.md).
-
 ## Framework in action — companion case studies
 
-**[Download the casebook PDF — 80 pages](https://github.com/markgoodbody-bit/mechanical-ethics/raw/refs/heads/main/casebook/pdf/Mechanical_Ethics_Casebook_2026-10-27.pdf)** · [PDF edition and build notes](casebook/pdf/README.md)
+A test call gets through while the fault on the named route can still be open. The new case follows what the service owner can keep working and what the next engineer can establish. [Read the case](casebook/09-which-route-carried-the-call.md) · [Run the TRACE example](https://github.com/markgoodbody-bit/TRACE/blob/main/examples/call-routing/README.md)
 
-[Read the casebook online](casebook/README.md). The **27 October edition** includes five studies: [IRS–ICE information disclosure](casebook/01-institutional-trust.md), [Camp Fire evacuation and refuge](casebook/02-camp-fire.md), [supervision capacity in technical employment](casebook/03-paid-first-rung.md), [GitLab's 2017 database recovery](casebook/06-gitlab-recovery.md), and [the US National Library Service](casebook/07-nls-reading-access.md). Four examine historical records; the employment study is an explicitly constructed design study. The [five-case comparison](casebook/08-reading-across-five-cases.md), source notes and editorial history are included in the **80-page PDF**.
-
-The [offline HTML reader](casebook/reader/README.md) remains the dated **26 October, three-case snapshot**. Use the current PDF or online chapters for all five studies.
-
-The casebook is maintained separately so case-specific evidence and corrections can evolve without rewriting the released book. These studies demonstrate how to investigate decisions and worthwhile possibilities; they do **not** establish field effectiveness. See the [original evidence limits](casebook/README.md#method-and-evidence) and the [additional cases' source receipt](casebook/sources/ADDITIONS_20261027.md). For the dated offline edition, [download the self-contained HTML reader](casebook/reader/README.md); GitHub's file view is source, not a hosted reading application.
+The 27 October casebook collects five studies covering information disclosure, wildfire evacuation, technical employment, database recovery and accessible library service. The October offline HTML reader contains the first three. The [online casebook](casebook/README.md) also carries the December call-routing case. [October casebook PDF](casebook/pdf/Mechanical_Ethics_Casebook_2026-10-27.pdf) · [PDF edition notes](casebook/pdf/README.md) · [Offline HTML reader](casebook/reader/README.md)
 
 ## Independent review and participation
 
@@ -56,9 +54,9 @@ Do not post private case histories, personal or confidential data, or material n
 
 ### Read the released baseline
 
-The **current released reader** is [v1.0.0](working-editions/v1.0/README.md). The old root-level `MECHANICAL_ETHICS.md`, `MECHANICAL_ETHICS.pdf`, eight legacy figures and previous release receipts were relocated **without changing their file bytes** into the [historical releases archive](history/releases/README.md). The original old paths remain available at the immutable [v0.8.0 tag](https://github.com/markgoodbody-bit/mechanical-ethics/tree/v0.8.0); links to those paths on moving `main` are superseded. The v0.8.0 source, PDF and figures still have their own deterministic integrity check.
+The published v1.0.0 reader includes its source-preserved manuscript and illustrated PDF. Its edition record traces the reader-copy corrections. [Original manuscript](working-editions/v1.0/ME10_DEV4R_CORR2_Source_Preserved_Master.md) · [Provenance](working-editions/v1.0/PROVENANCE.md) · [Reader-copy corrections](working-editions/v1.0/PDF_READER_CORRECTION.md)
 
-The many October v0.9 and early v1.0 branches were development and competing research alternatives, not additional released books. See the [research and draft PR archive](history/RESEARCH_ARCHIVE_20261026.md) for the historical source routes. Their existence is not a request to merge their texts over the source-preserved v1.0 edition.
+The [historical releases](history/releases/README.md) preserve earlier files and receipts. The [research and draft archive](history/RESEARCH_ARCHIVE_20261026.md) records the October alternatives. For the later reading copies, see the [working edition index](working-editions/README.md).
 
 ## Release integrity and rights
 
