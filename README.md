@@ -8,7 +8,7 @@ Mechanical Ethics proposes a **middle-out reasoning language** for people and AI
 
 | What you want to read | Where to start |
 | --- | --- |
-| Current working book, **ME 1.2.7** | [Read the manuscript](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.md) · [Illustrated PDF, 57 pages](https://raw.githubusercontent.com/markgoodbody-bit/mechanical-ethics/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.pdf) · [Working edition records](working-editions/README.md) |
+| Current working book, **ME 1.2.8** | [Read the manuscript](working-editions/v1.2.8/ME-1.2.8.md) · [Illustrated PDF](working-editions/v1.2.8/ME-1.2.8.pdf) · [Hope at the workshop](working-editions/v1.2.8/ME-1.2.8.md#hope-at-the-workbench) · [Working edition records](working-editions/README.md) |
 | Published book, **v1.0.0** | [Start with Mechanical Ethics v1.0.0](working-editions/v1.0/README.md) · [Illustrated PDF, 50 pages](working-editions/v1.0/Mechanical_Ethics_v1.0.0.pdf) · [Release record](RELEASE_v1.0.0.md) |
 | Worked examples | [Which route carried the call?](casebook/09-which-route-carried-the-call.md) · [Casebook](casebook/README.md) |
 | Companion language and mathematics | [TRACE 0.6.8](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [Current single-file TRACE for an AI reader](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) |
