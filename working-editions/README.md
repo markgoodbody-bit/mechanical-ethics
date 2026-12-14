@@ -1,9 +1,10 @@
 # Mechanical Ethics reading editions
 
-The working reader is **1.2.7**, dated 13 December 2026. It pairs with TRACE 0.6.8. The edition records below identify the texts and their sources. [Current manuscript](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.md) · [Illustrated PDF](https://raw.githubusercontent.com/markgoodbody-bit/mechanical-ethics/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.pdf) · [Working manuscript PR 89](https://github.com/markgoodbody-bit/mechanical-ethics/pull/89) · [Companion TRACE](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md)
+The working reader is **1.2.8**, dated 14 December 2026. It pairs with TRACE 0.6.8. The edition records below identify the texts and their sources. [Current manuscript](v1.2.8/ME-1.2.8.md) · [Illustrated PDF](v1.2.8/ME-1.2.8.pdf) · [Working manuscript PR 89](https://github.com/markgoodbody-bit/mechanical-ethics/pull/89) · [Companion TRACE](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md)
 
 | Working edition | What to look for |
 | --- | --- |
+| [1.2.8](v1.2.8/README.md) | A workshop gives a newcomer room to discover what they want and to propose the next thing it could make. |
 | [1.2.7](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/README.md) | Twelve library visits and which missing outcomes could establish better access. |
 | [1.2.6](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.6/README.md) | Leah’s repair, a student’s lost booking and a learner who can change the workshop offer. |
 | [1.2.5](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.5/README.md) | Permission for publication and the learner’s separate place to practise. |
