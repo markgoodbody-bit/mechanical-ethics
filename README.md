@@ -8,10 +8,12 @@ Mechanical Ethics proposes a **middle-out reasoning language** for people and AI
 
 | What you want to read | Where to start |
 | --- | --- |
-| Current working book, **ME 1.2.7** | [Read the manuscript](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.md) · [Illustrated PDF, 57 pages](https://raw.githubusercontent.com/markgoodbody-bit/mechanical-ethics/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.pdf) · [Working edition records](working-editions/README.md) |
-| Published book, **v1.0.0** | [Start with Mechanical Ethics v1.0.0](working-editions/v1.0/README.md) · [Illustrated PDF, 50 pages](working-editions/v1.0/Mechanical_Ethics_v1.0.0.pdf) · [Release record](RELEASE_v1.0.0.md) |
+| Current release, **v1.3.21** | [Book · 110-page PDF](working-editions/v1.3.21/ME-1.3.21.pdf) · [Release record](RELEASE_v1.3.21.md) · [Checksums](SHA256SUMS-v1.3.21.txt) |
+| Companion language and mathematics | [TRACE v0.7.55 r055](https://github.com/markgoodbody-bit/TRACE/blob/v0.7.55/TRACE-0.7.55/TRACE-0.7.55.md) |
+| Earlier working book, **ME 1.2.7** | [Read the manuscript](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.md) · [Illustrated PDF, 57 pages](https://raw.githubusercontent.com/markgoodbody-bit/mechanical-ethics/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.pdf) · [Working edition records](working-editions/README.md) |
+| Previous release, **v1.0.0** | [Start with Mechanical Ethics v1.0.0](working-editions/v1.0/README.md) · [Illustrated PDF, 50 pages](working-editions/v1.0/Mechanical_Ethics_v1.0.0.pdf) · [Release record](RELEASE_v1.0.0.md) |
 | Worked examples | [Which route carried the call?](casebook/09-which-route-carried-the-call.md) · [Casebook](casebook/README.md) |
-| Companion language and mathematics | [TRACE 0.6.8](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [Current single-file TRACE for an AI reader](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) |
+| Earlier companion readings | [TRACE 0.6.8](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [Earlier single-file TRACE for an AI reader](https://github.com/markgoodbody-bit/TRACE/blob/build/trace-offline-opening-20261130/working/ai-first/TRACE.md) |
 
 ## The idea in a minute
 
@@ -48,11 +50,14 @@ Do not post private case histories, personal or confidential data, or material n
 
 | Edition | What it is | Read |
 | --- | --- | --- |
-| **v1.0.0 — current formal release** | Source-preserved 14-chapter CORR2 manuscript, 50-page PDF and three original figures; released 26 October 2026; not independently validated | [Reader entrance](working-editions/v1.0/README.md) · [Release receipt](RELEASE_v1.0.0.md) |
-| **v0.8.0 — previous formal release** | Exact historical files retained in an archive and at the immutable v0.8.0 tag; not validated | [Markdown](history/releases/v0.8.0/MECHANICAL_ETHICS.md) · [PDF](history/releases/v0.8.0/MECHANICAL_ETHICS.pdf) · [Receipt](history/releases/v0.8.0/RELEASE_v0.8.0.md) |
+| **v1.3.21 — current formal release** | Illustrated research edition paired with TRACE 0.7.55 r055. Field benefit unproven. | [Book](working-editions/v1.3.21/ME-1.3.21.pdf) · [Release record](RELEASE_v1.3.21.md) |
+| **v1.0.0 — previous formal release** | Source-preserved 14-chapter CORR2 manuscript, 50-page PDF and three original figures; released 26 October 2026; not independently validated | [Reader entrance](working-editions/v1.0/README.md) · [Release receipt](RELEASE_v1.0.0.md) |
+| **v0.8.0 — historical formal release** | Exact historical files retained in an archive and at the immutable v0.8.0 tag; not validated | [Markdown](history/releases/v0.8.0/MECHANICAL_ETHICS.md) · [PDF](history/releases/v0.8.0/MECHANICAL_ETHICS.pdf) · [Receipt](history/releases/v0.8.0/RELEASE_v0.8.0.md) |
 | **v0.7.0 — historical release** | Earlier release remains available at the frozen v0.7.0 tag | [Receipt](history/releases/v0.7.0/RELEASE_v0.7.0.md) · [Tagged original](https://github.com/markgoodbody-bit/mechanical-ethics/tree/v0.7.0) |
 
 ### Read the released baseline
+
+For the current book see [v1.3.21](RELEASE_v1.3.21.md). The following sources document the earlier baseline.
 
 The published v1.0.0 reader includes its source-preserved manuscript and illustrated PDF. Its edition record traces the reader-copy corrections. [Original manuscript](working-editions/v1.0/ME10_DEV4R_CORR2_Source_Preserved_Master.md) · [Provenance](working-editions/v1.0/PROVENANCE.md) · [Reader-copy corrections](working-editions/v1.0/PDF_READER_CORRECTION.md)
 
@@ -60,10 +65,10 @@ The [historical releases](history/releases/README.md) preserve earlier files and
 
 ## Release integrity and rights
 
-The **current release decision is 26 October 2026** for v1.0.0; see its [release receipt](RELEASE_v1.0.0.md) and frozen-source integrity workflow. The previous v0.8.0 source and deterministic build workflow are deliberately preserved.
+The [v1.3.21 record](RELEASE_v1.3.21.md) identifies the current files. The 26 October 2026 decision covers v1.0.0; see its [release receipt](RELEASE_v1.0.0.md) and frozen-source integrity workflow. The previous v0.8.0 source and deterministic build workflow are deliberately preserved.
 
 Historical v0.8.0 document-control wording (including its original `CURRENT READER` claim) remains preserved in [its frozen receipt and files](history/releases/v0.8.0/RELEASE_v0.8.0.md), but is no longer the repository's current edition status. Both the active v1.0.0 identity check and the historical v0.8.0 deterministic rebuild check remain in CI.
 
-No general reuse, adaptation, redistribution or AI-training licence is granted for v1.0.0. The existing [AI training permission](AI_TRAINING_PERMISSION.md) is limited to the material and versions it explicitly names, principally released v0.7.0; public visibility does not extend it. Third-party references retain their own rights.
+No general reuse, adaptation, redistribution or AI-training licence is granted for v1.3.21 or v1.0.0. The existing [AI training permission](AI_TRAINING_PERMISSION.md) is limited to the material and versions it explicitly names, principally released v0.7.0; public visibility does not extend it. Third-party references retain their own rights.
 
 **Document integrity ≠ empirical efficacy. Publication ≠ endorsement. Criticism and correction remain welcome.**

@@ -1,6 +1,8 @@
 # Mechanical Ethics reading editions
 
-The working reader is **1.2.7**, dated 13 December 2026. It pairs with TRACE 0.6.8. The edition records below identify the texts and their sources. [Current manuscript](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.md) · [Illustrated PDF](https://raw.githubusercontent.com/markgoodbody-bit/mechanical-ethics/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.pdf) · [Working manuscript PR 89](https://github.com/markgoodbody-bit/mechanical-ethics/pull/89) · [Companion TRACE](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md)
+[Read v1.3.21](v1.3.21/ME-1.3.21.pdf) · [Release record](../RELEASE_v1.3.21.md)
+
+The earlier working reader is **1.2.7**, dated 13 December 2026. It pairs with TRACE 0.6.8. The edition records below identify the texts and their sources. [1.2.7 manuscript](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.md) · [Illustrated PDF](https://raw.githubusercontent.com/markgoodbody-bit/mechanical-ethics/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.pdf) · [Working manuscript PR 89](https://github.com/markgoodbody-bit/mechanical-ethics/pull/89) · [Companion TRACE](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md)
 
 | Working edition | What to look for |
 | --- | --- |
