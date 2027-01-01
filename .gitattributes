@@ -6,3 +6,4 @@
 *.svg text eol=lf
 *.png binary
 *.pdf binary
+/SHA256SUMS-v1.3.21.txt text eol=lf
